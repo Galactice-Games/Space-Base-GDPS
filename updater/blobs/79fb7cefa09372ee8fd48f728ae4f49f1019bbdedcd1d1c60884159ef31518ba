@@ -1,0 +1,40 @@
+PLAYING ON LINUX
+
+Space Base GDPS runs on Linux through Wine. New players: download the zip from
+the Releases page, extract it, then run the Linux launcher next to the game
+folder (not SpaceBase.exe inside it).
+
+    cd SpaceBaseGDPS
+    chmod +x sbgdps_linux
+    ./sbgdps_linux
+
+You need Wine:
+
+    Debian/Ubuntu   sudo apt install wine
+    Fedora          sudo dnf install wine
+    Arch            sudo pacman -S wine
+
+If Wine is not installed the launcher says so and stops; it also falls back to
+the WineZGUI flatpak (io.github.fastrizwaan.WineZGUI) if that is all you have.
+
+The launcher:
+
+  * checks for updates, then starts SpaceBase.exe under Wine
+  * runs a local proxy on 127.0.0.1:38571 so the game can reach the GDPS host
+    (the browser-facing aes.js anti-bot check is handled for you)
+  * closes the proxy again when the game exits
+
+The Wine prefix defaults to ~/Games/SpaceBaseGDPS-Prefix if it exists, else
+~/.local/share/sbgdps/wineprefix, and Wine creates it on first run. Override it:
+
+    SBGDPS_WINEPREFIX=/path/to/prefix ./sbgdps_linux
+
+Saves live outside the game folder and are never touched by updates, exactly as
+on Windows.
+
+If the game does not start, check .sbgdps-update.log next to the launcher, and
+try:
+
+    SBGDPS_UPDATE_URL=off ./sbgdps_linux
+
+to rule the updater out.
