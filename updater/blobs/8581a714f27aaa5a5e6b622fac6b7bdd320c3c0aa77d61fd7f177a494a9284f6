@@ -1,0 +1,11 @@
+READ BEFORE OPENING GDPS FOR THE FIRST TIME
+
+To play SpaceBase GDPS:
+1. Go back ONE folder (the main "SpaceBaseGDPS" folder).
+2. Open "SpaceBaseGDPS.exe" — the launcher next to the "Geometry Dash" folder.
+
+DO NOT open "SpaceBase.exe" inside this "Geometry Dash" folder.
+It bypasses the launcher and local proxy, so the server will NOT connect.
+
+Keep "SpaceBaseGDPS.exe" and the "Geometry Dash" folder together in the same folder.
+Do not move, rename, or delete either one.
