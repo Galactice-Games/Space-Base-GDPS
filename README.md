@@ -23,10 +23,11 @@ It runs the game under Wine and starts the GDPS proxy for you. See `LINUX.txt`.
 
 Download **`SpaceBaseGDPS-android.apk`** from the same Releases page.
 
-Because it is signed with the Space Base key, you must uninstall any existing Geometry
-Dash first (uninstalling erases local progress, so back it up if needed). Then install the
-APK and open it. The APK points at the same GDPS through the Cloudflare Worker proxy, so
-no PC or local proxy is required.
+It installs alongside the official Geometry Dash as a separate app labelled
+**SpaceBaseGDPS**, so you can keep both. If you installed an earlier Space Base GDPS APK
+(which shared Geometry Dash's package), uninstall that older Space Base copy first — your
+official Geometry Dash is untouched. The APK points at the same GDPS through the
+Cloudflare Worker proxy, so no PC or local proxy is required.
 
 ## Updates
 
